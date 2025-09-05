@@ -1,0 +1,26 @@
+# Test: test_3_1_credit_negatif
+# Description: Crédit montant négatif
+# Input sequence: '2\n-100\n4\n'
+=================================
+
+--------------------------------
+Account Management System
+1. View Balance
+2. Credit Account
+3. Debit Account
+4. Exit
+--------------------------------
+Enter your choice (1-4): 
+Enter credit amount: Amount credited. New balance: 001100.00
+--------------------------------
+Account Management System
+1. View Balance
+2. Credit Account
+3. Debit Account
+4. Exit
+--------------------------------
+Enter your choice (1-4): 
+Exiting the program. Goodbye!
+
+
+# Exit code: 0

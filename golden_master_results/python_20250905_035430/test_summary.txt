@@ -1,0 +1,43 @@
+Golden Master Test Results Summary
+=================================
+Program Type: python
+Execution Date: 2025-09-05T03:54:31.879773
+Total Tests: 27
+Successful Tests: 27
+Failed Tests: 0
+
+Test Files Generated:
+-------------------
+✓ test_1_1_menu_initial.txt (364 bytes)
+✓ test_1_2_choix_invalide_numero.txt (582 bytes)
+✓ test_1_3_choix_invalide_caractere.txt (588 bytes)
+✓ test_2_1_consultation_solde_initial.txt (576 bytes)
+✓ test_2_3_credit_montant_valide.txt (625 bytes)
+✓ test_2_4_credit_montant_entier.txt (606 bytes)
+✓ test_2_5_credit_montant_zero.txt (601 bytes)
+✓ test_2_6_credit_montant_centimes.txt (624 bytes)
+✓ test_2_7_credit_gros_montant.txt (607 bytes)
+✓ test_2_8_debit_montant_valide.txt (605 bytes)
+✓ test_2_9_debit_egal_solde.txt (611 bytes)
+✓ test_2_10_debit_superieur_solde.txt (618 bytes)
+✓ test_2_11_debit_montant_zero.txt (599 bytes)
+✓ test_2_12_debit_centimes.txt (598 bytes)
+✓ test_3_1_credit_negatif.txt (602 bytes)
+✓ test_3_2_debit_negatif.txt (598 bytes)
+✓ test_3_3_montant_non_numerique.txt (624 bytes)
+✓ test_3_4_montant_vide.txt (584 bytes)
+✓ test_3_5_trop_decimales.txt (612 bytes)
+✓ test_3_6_montant_overflow.txt (618 bytes)
+✓ test_4_1_credit_consultation.txt (824 bytes)
+✓ test_4_2_debit_consultation.txt (820 bytes)
+✓ test_4_3_multiples_credits.txt (1051 bytes)
+✓ test_4_4_credit_puis_debit.txt (1051 bytes)
+✓ test_4_5_debit_insuffisant_consultation.txt (844 bytes)
+✓ test_7_1_precision_zero_decimal.txt (821 bytes)
+✓ test_7_2_precision_centimes.txt (825 bytes)
+
+Failed Tests (exit code != 0):
+-----------------------------
+
+To compare with other results:
+diff -ru --color=always golden_master_results/python_20250905_035430 other_results_directory/

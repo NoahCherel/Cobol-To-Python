@@ -1,0 +1,227 @@
+{
+  "summary": {
+    "program_type": "cobol",
+    "execution_date": "2025-09-05T03:54:23.300993",
+    "total_tests": 27,
+    "successful_tests": 27,
+    "failed_tests": 0
+  },
+  "test_results": [
+    {
+      "test_name": "test_1_1_menu_initial",
+      "description": "Affichage du menu initial et sortie",
+      "input_sequence": "4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_1_1_menu_initial.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_1_2_choix_invalide_numero",
+      "description": "Choix menu invalide - numéro",
+      "input_sequence": "5\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_1_2_choix_invalide_numero.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_1_3_choix_invalide_caractere",
+      "description": "Choix menu invalide - caractère",
+      "input_sequence": "a\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_1_3_choix_invalide_caractere.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_2_1_consultation_solde_initial",
+      "description": "Consultation solde initial",
+      "input_sequence": "1\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_2_1_consultation_solde_initial.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_2_3_credit_montant_valide",
+      "description": "Crédit montant valide avec décimales",
+      "input_sequence": "2\n100.50\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_2_3_credit_montant_valide.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_2_4_credit_montant_entier",
+      "description": "Crédit montant entier",
+      "input_sequence": "2\n200\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_2_4_credit_montant_entier.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_2_5_credit_montant_zero",
+      "description": "Crédit montant zéro",
+      "input_sequence": "2\n0\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_2_5_credit_montant_zero.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_2_6_credit_montant_centimes",
+      "description": "Crédit montant minimal avec centimes",
+      "input_sequence": "2\n0.01\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_2_6_credit_montant_centimes.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_2_7_credit_gros_montant",
+      "description": "Crédit gros montant",
+      "input_sequence": "2\n99999.99\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_2_7_credit_gros_montant.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_2_8_debit_montant_valide",
+      "description": "Débit montant valide",
+      "input_sequence": "3\n50.25\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_2_8_debit_montant_valide.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_2_9_debit_egal_solde",
+      "description": "Débit montant égal au solde",
+      "input_sequence": "3\n1000.00\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_2_9_debit_egal_solde.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_2_10_debit_superieur_solde",
+      "description": "Débit montant supérieur au solde",
+      "input_sequence": "3\n1500.00\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_2_10_debit_superieur_solde.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_2_11_debit_montant_zero",
+      "description": "Débit montant zéro",
+      "input_sequence": "3\n0\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_2_11_debit_montant_zero.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_2_12_debit_centimes",
+      "description": "Débit avec centimes",
+      "input_sequence": "3\n0.01\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_2_12_debit_centimes.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_3_1_credit_negatif",
+      "description": "Crédit montant négatif",
+      "input_sequence": "2\n-100\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_3_1_credit_negatif.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_3_2_debit_negatif",
+      "description": "Débit montant négatif",
+      "input_sequence": "3\n-50\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_3_2_debit_negatif.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_3_3_montant_non_numerique",
+      "description": "Montant avec caractères non numériques",
+      "input_sequence": "2\nabc\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_3_3_montant_non_numerique.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_3_4_montant_vide",
+      "description": "Montant vide",
+      "input_sequence": "2\n\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_3_4_montant_vide.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_3_5_trop_decimales",
+      "description": "Montant avec trop de décimales",
+      "input_sequence": "2\n100.123\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_3_5_trop_decimales.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_3_6_montant_overflow",
+      "description": "Montant dépassant limites COBOL",
+      "input_sequence": "2\n1000000.00\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_3_6_montant_overflow.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_4_1_credit_consultation",
+      "description": "Séquence crédit puis consultation",
+      "input_sequence": "2\n100\n1\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_4_1_credit_consultation.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_4_2_debit_consultation",
+      "description": "Séquence débit puis consultation",
+      "input_sequence": "3\n50\n1\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_4_2_debit_consultation.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_4_3_multiples_credits",
+      "description": "Multiples crédits",
+      "input_sequence": "2\n100\n2\n200\n1\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_4_3_multiples_credits.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_4_4_credit_puis_debit",
+      "description": "Crédit puis débit",
+      "input_sequence": "2\n500\n3\n200\n1\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_4_4_credit_puis_debit.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_4_5_debit_insuffisant_consultation",
+      "description": "Débit avec fonds insuffisants puis consultation",
+      "input_sequence": "3\n2000\n1\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_4_5_debit_insuffisant_consultation.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_7_1_precision_zero_decimal",
+      "description": "Vérification format avec .00",
+      "input_sequence": "2\n100\n1\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_7_1_precision_zero_decimal.txt",
+      "success": true
+    },
+    {
+      "test_name": "test_7_2_precision_centimes",
+      "description": "Vérification format avec centimes",
+      "input_sequence": "2\n100.01\n1\n4\n",
+      "exit_code": 0,
+      "output_file": "golden_master_results/cobol_20250905_035422/test_7_2_precision_centimes.txt",
+      "success": true
+    }
+  ]
+}

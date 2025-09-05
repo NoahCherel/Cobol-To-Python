@@ -1,0 +1,27 @@
+# Test: test_2_10_debit_superieur_solde
+# Description: Débit montant supérieur au solde
+# Input sequence: '3\n1500.00\n4\n'
+=================================
+
+--------------------------------
+Account Management System
+1. View Balance
+2. Credit Account
+3. Debit Account
+4. Exit
+--------------------------------
+Enter your choice (1-4): 
+Enter debit amount: 
+Insufficient funds for this debit.
+--------------------------------
+Account Management System
+1. View Balance
+2. Credit Account
+3. Debit Account
+4. Exit
+--------------------------------
+Enter your choice (1-4): 
+Exiting the program. Goodbye!
+
+
+# Exit code: 0

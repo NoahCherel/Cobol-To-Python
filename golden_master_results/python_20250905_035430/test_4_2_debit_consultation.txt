@@ -1,0 +1,36 @@
+# Test: test_4_2_debit_consultation
+# Description: Séquence débit puis consultation
+# Input sequence: '3\n50\n1\n4\n'
+=================================
+
+--------------------------------
+Account Management System
+1. View Balance
+2. Credit Account
+3. Debit Account
+4. Exit
+--------------------------------
+Enter your choice (1-4): 
+Enter debit amount: 
+Amount debited. New balance: 000950.00
+--------------------------------
+Account Management System
+1. View Balance
+2. Credit Account
+3. Debit Account
+4. Exit
+--------------------------------
+Enter your choice (1-4): 
+Current balance: 000950.00
+--------------------------------
+Account Management System
+1. View Balance
+2. Credit Account
+3. Debit Account
+4. Exit
+--------------------------------
+Enter your choice (1-4): 
+Exiting the program. Goodbye!
+
+
+# Exit code: 0
